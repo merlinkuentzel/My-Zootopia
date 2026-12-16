@@ -9,32 +9,33 @@ def all_animal(show_animals):
     """Read data from animals_data.json"""
     output = ""
     for animal in show_animals:
-        output  += '<li class="cards__item"><br>'
+        output += '<li class="cards__item"><br>\n'
         if "name" in animal:
             name = animal["name"]
-            output += f"Name: {name}<br>\n"
+            output += f'<div class="card__title"></strong>{name}</div>\n'
 
         characteristics = animal.get("characteristics", {})
+        output += '<p class="card__text">\n'
 
         if "diet" in characteristics:
             diet = characteristics["diet"]
-            output += f"Diet: {diet}<br>\n"
+            output += f"<strong>Diet:</strong> {diet}<br>\n"
 
         if "locations" in animal:
             if len(animal["locations"]) > 0:
                 location = animal["locations"]
-                output += f"Location: {location[0]}<br>\n"
+                output += f"<strong>Location:</strong> {location[0]}<br>\n"
 
         if "type" in characteristics:
             animal_type = characteristics["type"]
-            output += f"Type: {animal_type}<br>\n"
-
-        output += '</li>'
+            output += f"<strong>Type:</strong> {animal_type}<br>\n"
+        output += '</p>'
+        output += '</li>\n'
     return output
 
 def load_html(html_path):
     """ Loads an HTML-Code """
-    with open(html_path, "r") as show_html:
+    with open(html_path, "r", encoding="utf-8") as show_html:
         html = show_html.read()
 
         return html
