@@ -9,27 +9,27 @@ def all_animal(show_animals):
     """Read data from animals_data.json"""
     output = ""
     for animal in show_animals:
+        output  += '<li class="cards__item"><br>'
         if "name" in animal:
             name = animal["name"]
-            output += f"Name: {name}\n"
+            output += f"Name: {name}<br>\n"
 
         characteristics = animal.get("characteristics", {})
 
         if "diet" in characteristics:
             diet = characteristics["diet"]
-            output += f"Diet: {diet}\n"
+            output += f"Diet: {diet}<br>\n"
 
         if "locations" in animal:
             if len(animal["locations"]) > 0:
                 location = animal["locations"]
-                output += f"Location: {location[0]}\n"
+                output += f"Location: {location[0]}<br>\n"
 
         if "type" in characteristics:
             animal_type = characteristics["type"]
-            output += f"Type: {animal_type}\n"
+            output += f"Type: {animal_type}<br>\n"
 
-        output += "\n"
-
+        output += '</li>'
     return output
 
 def load_html(html_path):
