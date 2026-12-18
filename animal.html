@@ -1,5 +1,6 @@
 <html>
     <head>
+        <meta charset="UTF-8">
         <style>
         @gray-darker:               #444444;
         @gray-dark:                 #696969;
@@ -62,135 +63,267 @@
           line-height: 2;
           margin-bottom: 1.25rem;
         }
+
+        .animal-details {
+          list-style: none;
+          padding: 0;
+          margin: 15px 0 0 0;
+        }
+
+        .animal-detail {
+          padding: 8px 0;
+          border-bottom: 1px solid #ececec;
+          font-size: 0.9rem;
+          color: #696969;
+        }
         </style>
     </head>
     <body>
         <h1>My Animal Repository</h1>
         <ul class="cards">
-            <li class="cards__item"><br>
-<div class="card__title"></strong>American Foxhound</div>
-<p class="card__text">
-<strong>Diet:</strong> Omnivore<br>
-<strong>Location:</strong> North-America<br>
-<strong>Type:</strong> Hound<br>
-</p></li>
-<li class="cards__item"><br>
-<div class="card__title"></strong>Arctic Fox</div>
-<p class="card__text">
-<strong>Diet:</strong> Carnivore<br>
-<strong>Location:</strong> Eurasia<br>
-<strong>Type:</strong> Mammal<br>
-</p></li>
-<li class="cards__item"><br>
-<div class="card__title"></strong>Cross Fox</div>
-<p class="card__text">
-<strong>Diet:</strong> Carnivore<br>
-<strong>Location:</strong> North-America<br>
-<strong>Type:</strong> mammal<br>
-</p></li>
-<li class="cards__item"><br>
-<div class="card__title"></strong>Darwin’s fox</div>
-<p class="card__text">
-<strong>Diet:</strong> Omnivore<br>
-<strong>Location:</strong> South-America<br>
-<strong>Type:</strong> Mammal<br>
-</p></li>
-<li class="cards__item"><br>
-<div class="card__title"></strong>English Foxhound</div>
-<p class="card__text">
-<strong>Diet:</strong> Omnivore<br>
-<strong>Location:</strong> Europe<br>
-</p></li>
-<li class="cards__item"><br>
-<div class="card__title"></strong>Fennec Fox</div>
-<p class="card__text">
-<strong>Diet:</strong> Omnivore<br>
-<strong>Location:</strong> Africa<br>
-</p></li>
-<li class="cards__item"><br>
-<div class="card__title"></strong>Fox</div>
-<p class="card__text">
-<strong>Diet:</strong> Carnivore<br>
-<strong>Location:</strong> Africa<br>
-<strong>Type:</strong> Mammal<br>
-</p></li>
-<li class="cards__item"><br>
-<div class="card__title"></strong>Fox Snakes</div>
-<p class="card__text">
-<strong>Diet:</strong> Carnivore<br>
-<strong>Location:</strong> North-America<br>
-</p></li>
-<li class="cards__item"><br>
-<div class="card__title"></strong>Fox Squirrel</div>
-<p class="card__text">
-<strong>Diet:</strong> Omnivore<br>
-<strong>Location:</strong> Central-America<br>
-<strong>Type:</strong> rodent<br>
-</p></li>
-<li class="cards__item"><br>
-<div class="card__title"></strong>Fox Terrier</div>
-<p class="card__text">
-<strong>Diet:</strong> Omnivore<br>
-<strong>Location:</strong> Europe<br>
-</p></li>
-<li class="cards__item"><br>
-<div class="card__title"></strong>Golden-Crowned Flying Fox</div>
-<p class="card__text">
-<strong>Diet:</strong> Herbivore<br>
-<strong>Location:</strong> Asia<br>
-</p></li>
-<li class="cards__item"><br>
-<div class="card__title"></strong>Gray Fox</div>
-<p class="card__text">
-<strong>Diet:</strong> Omnivore<br>
-<strong>Location:</strong> Central-America<br>
-<strong>Type:</strong> Mammal<br>
-</p></li>
-<li class="cards__item"><br>
-<div class="card__title"></strong>Kit Fox</div>
-<p class="card__text">
-<strong>Diet:</strong> Omnivore<br>
-<strong>Location:</strong> Central-America<br>
-<strong>Type:</strong> mammal<br>
-</p></li>
-<li class="cards__item"><br>
-<div class="card__title"></strong>Marble Fox</div>
-<p class="card__text">
-<strong>Diet:</strong> Omnivore<br>
-<strong>Location:</strong> North-America<br>
-<strong>Type:</strong> Mammal<br>
-</p></li>
-<li class="cards__item"><br>
-<div class="card__title"></strong>Red Fox</div>
-<p class="card__text">
-<strong>Diet:</strong> Omnivore<br>
-<strong>Location:</strong> Africa<br>
-</p></li>
-<li class="cards__item"><br>
-<div class="card__title"></strong>Smooth Fox Terrier</div>
-<p class="card__text">
-<strong>Diet:</strong> Omnivore<br>
-<strong>Location:</strong> Europe<br>
-</p></li>
-<li class="cards__item"><br>
-<div class="card__title"></strong>Tibetan Fox</div>
-<p class="card__text">
-<strong>Diet:</strong> Carnivore<br>
-<strong>Location:</strong> Asia<br>
-<strong>Type:</strong> Mammal<br>
-</p></li>
-<li class="cards__item"><br>
-<div class="card__title"></strong>Toy Fox Terrier</div>
-<p class="card__text">
-<strong>Diet:</strong> Omnivore<br>
-<strong>Location:</strong> North-America<br>
-</p></li>
-<li class="cards__item"><br>
-<div class="card__title"></strong>Wire Fox Terrier</div>
-<p class="card__text">
-<strong>Diet:</strong> Omnivore<br>
-<strong>Location:</strong> Europe<br>
-</p></li>
+            <li class="cards__item">
+<div class="card__title"><strong>American Foxhound</strong></div>
+<div class="card__text">
+<ul class="animal-details">
+<li class="animal-detail"><strong>Diet:</strong> Omnivore</li>
+<li class="animal-detail"><strong>Location:</strong> North-America</li>
+<li class="animal-detail"><strong>Type:</strong> Hound</li>
+<li class="animal-detail"><strong>Color:</strong> BlackWhiteTan</li>
+<li class="animal-detail"><strong>Skin Type:</strong> Hair</li>
+</ul>
+</div>
+</li>
+<li class="cards__item">
+<div class="card__title"><strong>Arctic Fox</strong></div>
+<div class="card__text">
+<ul class="animal-details">
+<li class="animal-detail"><strong>Diet:</strong> Carnivore</li>
+<li class="animal-detail"><strong>Location:</strong> Eurasia</li>
+<li class="animal-detail"><strong>Type:</strong> Mammal</li>
+<li class="animal-detail"><strong>Color:</strong> GreyBlackWhite</li>
+<li class="animal-detail"><strong>Weight:</strong> 1.4kg - 9.4kg (3lbs - 21lbs)</li>
+<li class="animal-detail"><strong>Top Speed:</strong> 30 mph</li>
+<li class="animal-detail"><strong>Skin Type:</strong> Fur</li>
+</ul>
+</div>
+</li>
+<li class="cards__item">
+<div class="card__title"><strong>Cross Fox</strong></div>
+<div class="card__text">
+<ul class="animal-details">
+<li class="animal-detail"><strong>Diet:</strong> Carnivore</li>
+<li class="animal-detail"><strong>Location:</strong> North-America</li>
+<li class="animal-detail"><strong>Type:</strong> mammal</li>
+<li class="animal-detail"><strong>Color:</strong> RedBlackSilver</li>
+<li class="animal-detail"><strong>Top Speed:</strong> 31 mph</li>
+<li class="animal-detail"><strong>Skin Type:</strong> Fur</li>
+</ul>
+</div>
+</li>
+<li class="cards__item">
+<div class="card__title"><strong>Darwin’s fox</strong></div>
+<div class="card__text">
+<ul class="animal-details">
+<li class="animal-detail"><strong>Diet:</strong> Omnivore</li>
+<li class="animal-detail"><strong>Location:</strong> South-America</li>
+<li class="animal-detail"><strong>Type:</strong> Mammal</li>
+<li class="animal-detail"><strong>Color:</strong> GreyRedBlack</li>
+<li class="animal-detail"><strong>Weight:</strong> 4 to 8.7 pounds</li>
+<li class="animal-detail"><strong>Top Speed:</strong> 45 mph</li>
+<li class="animal-detail"><strong>Skin Type:</strong> Fur</li>
+</ul>
+</div>
+</li>
+<li class="cards__item">
+<div class="card__title"><strong>English Foxhound</strong></div>
+<div class="card__text">
+<ul class="animal-details">
+<li class="animal-detail"><strong>Diet:</strong> Omnivore</li>
+<li class="animal-detail"><strong>Location:</strong> Europe</li>
+<li class="animal-detail"><strong>Color:</strong> BlackWhiteTanMulti-colored</li>
+<li class="animal-detail"><strong>Weight:</strong> 75 pounds</li>
+<li class="animal-detail"><strong>Skin Type:</strong> Hair</li>
+</ul>
+</div>
+</li>
+<li class="cards__item">
+<div class="card__title"><strong>Fennec Fox</strong></div>
+<div class="card__text">
+<ul class="animal-details">
+<li class="animal-detail"><strong>Diet:</strong> Omnivore</li>
+<li class="animal-detail"><strong>Location:</strong> Africa</li>
+<li class="animal-detail"><strong>Color:</strong> WhiteCreamSandy</li>
+<li class="animal-detail"><strong>Weight:</strong> 1kg - 1.5kg (2.2lbs - 3.3lbs)</li>
+<li class="animal-detail"><strong>Top Speed:</strong> 25 mph</li>
+<li class="animal-detail"><strong>Skin Type:</strong> Fur</li>
+</ul>
+</div>
+</li>
+<li class="cards__item">
+<div class="card__title"><strong>Fox</strong></div>
+<div class="card__text">
+<ul class="animal-details">
+<li class="animal-detail"><strong>Diet:</strong> Carnivore</li>
+<li class="animal-detail"><strong>Location:</strong> Africa</li>
+<li class="animal-detail"><strong>Type:</strong> Mammal</li>
+<li class="animal-detail"><strong>Color:</strong> BrownRedBlackTan</li>
+<li class="animal-detail"><strong>Weight:</strong> 5kg - 11kg (11lbs - 24lbs)</li>
+<li class="animal-detail"><strong>Top Speed:</strong> 29 mph</li>
+<li class="animal-detail"><strong>Skin Type:</strong> Fur</li>
+</ul>
+</div>
+</li>
+<li class="cards__item">
+<div class="card__title"><strong>Fox Snakes</strong></div>
+<div class="card__text">
+<ul class="animal-details">
+<li class="animal-detail"><strong>Diet:</strong> Carnivore</li>
+<li class="animal-detail"><strong>Location:</strong> North-America</li>
+<li class="animal-detail"><strong>Color:</strong> BrownGreyBeigeChestnut</li>
+<li class="animal-detail"><strong>Skin Type:</strong> Scales</li>
+</ul>
+</div>
+</li>
+<li class="cards__item">
+<div class="card__title"><strong>Fox Squirrel</strong></div>
+<div class="card__text">
+<ul class="animal-details">
+<li class="animal-detail"><strong>Diet:</strong> Omnivore</li>
+<li class="animal-detail"><strong>Location:</strong> Central-America</li>
+<li class="animal-detail"><strong>Type:</strong> rodent</li>
+<li class="animal-detail"><strong>Color:</strong> BrownGrey-Brown</li>
+<li class="animal-detail"><strong>Top Speed:</strong> 17 mph</li>
+<li class="animal-detail"><strong>Skin Type:</strong> Fur</li>
+</ul>
+</div>
+</li>
+<li class="cards__item">
+<div class="card__title"><strong>Fox Terrier</strong></div>
+<div class="card__text">
+<ul class="animal-details">
+<li class="animal-detail"><strong>Diet:</strong> Omnivore</li>
+<li class="animal-detail"><strong>Location:</strong> Europe</li>
+<li class="animal-detail"><strong>Weight:</strong> 8kg (18lbs)</li>
+<li class="animal-detail"><strong>Skin Type:</strong> Hair</li>
+</ul>
+</div>
+</li>
+<li class="cards__item">
+<div class="card__title"><strong>Golden-Crowned Flying Fox</strong></div>
+<div class="card__text">
+<ul class="animal-details">
+<li class="animal-detail"><strong>Diet:</strong> Herbivore</li>
+<li class="animal-detail"><strong>Location:</strong> Asia</li>
+<li class="animal-detail"><strong>Color:</strong> BlackGold</li>
+<li class="animal-detail"><strong>Weight:</strong> 3.1 pounds</li>
+<li class="animal-detail"><strong>Skin Type:</strong> Hair</li>
+</ul>
+</div>
+</li>
+<li class="cards__item">
+<div class="card__title"><strong>Gray Fox</strong></div>
+<div class="card__text">
+<ul class="animal-details">
+<li class="animal-detail"><strong>Diet:</strong> Omnivore</li>
+<li class="animal-detail"><strong>Location:</strong> Central-America</li>
+<li class="animal-detail"><strong>Type:</strong> Mammal</li>
+<li class="animal-detail"><strong>Color:</strong> GreyRedBlackWhite</li>
+<li class="animal-detail"><strong>Weight:</strong> 3.2-6.4kg (7-14lbs)</li>
+<li class="animal-detail"><strong>Top Speed:</strong> 28 mph</li>
+<li class="animal-detail"><strong>Skin Type:</strong> Fur</li>
+</ul>
+</div>
+</li>
+<li class="cards__item">
+<div class="card__title"><strong>Kit Fox</strong></div>
+<div class="card__text">
+<ul class="animal-details">
+<li class="animal-detail"><strong>Diet:</strong> Omnivore</li>
+<li class="animal-detail"><strong>Location:</strong> Central-America</li>
+<li class="animal-detail"><strong>Type:</strong> mammal</li>
+<li class="animal-detail"><strong>Color:</strong> GreyYellowBlackWhite</li>
+<li class="animal-detail"><strong>Weight:</strong> 4.5 to five pounds</li>
+<li class="animal-detail"><strong>Top Speed:</strong> 25 mph</li>
+<li class="animal-detail"><strong>Skin Type:</strong> Fur</li>
+</ul>
+</div>
+</li>
+<li class="cards__item">
+<div class="card__title"><strong>Marble Fox</strong></div>
+<div class="card__text">
+<ul class="animal-details">
+<li class="animal-detail"><strong>Diet:</strong> Omnivore</li>
+<li class="animal-detail"><strong>Location:</strong> North-America</li>
+<li class="animal-detail"><strong>Type:</strong> Mammal</li>
+<li class="animal-detail"><strong>Color:</strong> BrownBlackWhite</li>
+<li class="animal-detail"><strong>Weight:</strong> 1-10kg (3-21lbs)</li>
+<li class="animal-detail"><strong>Top Speed:</strong> 30 mph</li>
+<li class="animal-detail"><strong>Skin Type:</strong> Fur</li>
+</ul>
+</div>
+</li>
+<li class="cards__item">
+<div class="card__title"><strong>Red Fox</strong></div>
+<div class="card__text">
+<ul class="animal-details">
+<li class="animal-detail"><strong>Diet:</strong> Omnivore</li>
+<li class="animal-detail"><strong>Location:</strong> Africa</li>
+<li class="animal-detail"><strong>Color:</strong> BrownGreyRedBlackSilver</li>
+<li class="animal-detail"><strong>Weight:</strong> 6.5-24 lbs</li>
+<li class="animal-detail"><strong>Top Speed:</strong> 31 mph</li>
+<li class="animal-detail"><strong>Skin Type:</strong> Hair</li>
+</ul>
+</div>
+</li>
+<li class="cards__item">
+<div class="card__title"><strong>Smooth Fox Terrier</strong></div>
+<div class="card__text">
+<ul class="animal-details">
+<li class="animal-detail"><strong>Diet:</strong> Omnivore</li>
+<li class="animal-detail"><strong>Location:</strong> Europe</li>
+<li class="animal-detail"><strong>Color:</strong> BrownBlackWhiteTan</li>
+<li class="animal-detail"><strong>Skin Type:</strong> Hair</li>
+</ul>
+</div>
+</li>
+<li class="cards__item">
+<div class="card__title"><strong>Tibetan Fox</strong></div>
+<div class="card__text">
+<ul class="animal-details">
+<li class="animal-detail"><strong>Diet:</strong> Carnivore</li>
+<li class="animal-detail"><strong>Location:</strong> Asia</li>
+<li class="animal-detail"><strong>Type:</strong> Mammal</li>
+<li class="animal-detail"><strong>Color:</strong> GreyTan</li>
+<li class="animal-detail"><strong>Weight:</strong> 8-12 lbs (4-5 kg)</li>
+<li class="animal-detail"><strong>Top Speed:</strong> 44 mph</li>
+<li class="animal-detail"><strong>Skin Type:</strong> Fur</li>
+</ul>
+</div>
+</li>
+<li class="cards__item">
+<div class="card__title"><strong>Toy Fox Terrier</strong></div>
+<div class="card__text">
+<ul class="animal-details">
+<li class="animal-detail"><strong>Diet:</strong> Omnivore</li>
+<li class="animal-detail"><strong>Location:</strong> North-America</li>
+<li class="animal-detail"><strong>Color:</strong> BlackWhiteTanChocolate</li>
+<li class="animal-detail"><strong>Weight:</strong> 13 pounds</li>
+<li class="animal-detail"><strong>Skin Type:</strong> Hair</li>
+</ul>
+</div>
+</li>
+<li class="cards__item">
+<div class="card__title"><strong>Wire Fox Terrier</strong></div>
+<div class="card__text">
+<ul class="animal-details">
+<li class="animal-detail"><strong>Diet:</strong> Omnivore</li>
+<li class="animal-detail"><strong>Location:</strong> Europe</li>
+<li class="animal-detail"><strong>Color:</strong> BlackWhiteTan</li>
+<li class="animal-detail"><strong>Weight:</strong> 19 lbs</li>
+<li class="animal-detail"><strong>Skin Type:</strong> Hair</li>
+</ul>
+</div>
+</li>
 
         </ul>
     </body>
